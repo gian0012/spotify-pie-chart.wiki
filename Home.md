@@ -1,0 +1,1 @@
+At the moment, the GitHub Page doesn't display values because I'm waiting for a response by Spotify, that have to allow my app to manage Spotify API data. As i read, It can also takes months, so sad.
